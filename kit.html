@@ -56,6 +56,14 @@ ul.dots li:before{content:"";position:absolute;left:0;top:.6em;width:12px;height
 .box{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px 22px;text-align:center}
 footer{padding:8px 0 56px;text-align:center;font-size:16px;color:var(--muted)}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1501071144189197');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1501071144189197&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 
@@ -158,5 +166,21 @@ footer{padding:8px 0 56px;text-align:center;font-size:16px;color:var(--muted)}
 </div>
 <footer><div class="wrap">Dúvidas? Fale comigo no <a href="https://wa.me/message/4W5EBGGFLVN3A1" style="font-weight:800">WhatsApp</a> ou no Instagram <a href="https://www.instagram.com/psicopedagogamichellegb" style="font-weight:800">@psicopedagogamichellegb</a></div></footer>
 
+<script>
+/* Eventos do Meta Pixel: ViewContent ao abrir; InitiateCheckout ao clicar em comprar */
+(function(){
+  try{ fbq('track','ViewContent',{content_name:'Kit 30 brincadeiras de 10 minutos',content_type:'product',value:24.90,currency:'BRL'}); }catch(e){}
+  var links=document.querySelectorAll('a[href*="buy.stripe.com"]');
+  for(var i=0;i<links.length;i++){
+    links[i].addEventListener('click',function(ev){
+      var href=this.href;
+      try{ fbq('track','InitiateCheckout',{content_name:'Kit 30 brincadeiras de 10 minutos',value:24.90,currency:'BRL'}); }catch(e){}
+      if(ev.ctrlKey||ev.metaKey||ev.shiftKey||this.target==='_blank') return;
+      ev.preventDefault();
+      setTimeout(function(){ window.location.href=href; },250);
+    });
+  }
+})();
+</script>
 </body>
 </html>
