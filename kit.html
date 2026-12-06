@@ -64,6 +64,11 @@ footer{padding:8px 0 56px;text-align:center;font-size:16px;color:var(--muted)}
 .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,253,248,.97);border-top:1px solid var(--line);padding:10px 14px;display:flex;justify-content:center;box-shadow:0 -4px 16px rgba(47,74,56,.10)}
 .stickybar .btn{width:100%;max-width:520px;margin:0}
 body{padding-bottom:78px}
+
+.vid{text-align:center}
+.vid p{max-width:520px;margin:0 auto 18px;color:var(--muted)}
+.vidbox{width:100%;max-width:300px;margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(47,74,56,.18);background:#F7F2E7;line-height:0}
+.vidbox video{width:100%;height:auto;display:block;aspect-ratio:9/16;background:#F7F2E7}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -85,6 +90,17 @@ fbq('track','PageView');
   <a class="btn" href="https://buy.stripe.com/aFa9ATga00X508O3T0b7y01">Quero o kit: R$ 24,90</a>
   <p class="note">Pix ou cartão. O PDF abre na tela logo depois do pagamento.</p>
 </div>
+
+<div class="sec w vid"><div class="wrap">
+  <h2>Por que 10 minutos de brincadeira ajudam?</h2>
+  <p>Veja em pouco mais de 1 minuto como o cérebro da criança aprende com repetição, de pouquinho em pouquinho.</p>
+  <div class="vidbox">
+    <video id="vidkit" controls playsinline preload="none" poster="videos/neuroplasticidade-poster.jpg" aria-label="Vídeo: neuroplasticidade para os pais">
+      <source src="videos/neuroplasticidade-para-os-pais.mp4" type="video/mp4">
+      Seu navegador não consegue reproduzir este vídeo.
+    </video>
+  </div>
+</div></div>
 
 <div class="sec"><div class="wrap">
   <h2>Férias também podem ser momentos de grandes descobertas</h2>
@@ -197,6 +213,16 @@ fbq('track','PageView');
       setTimeout(function(){ window.location.href=href; },250);
     });
   }
+})();
+</script>
+<script>
+(function(){
+  var v=document.getElementById('vidkit'); if(!v) return;
+  var sent=false;
+  v.addEventListener('play',function(){
+    if(sent) return; sent=true;
+    try{ fbq('trackCustom','VideoPlay',{video:'neuroplasticidade-para-os-pais'}); }catch(e){}
+  });
 })();
 </script>
 </body>
