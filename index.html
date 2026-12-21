@@ -40,6 +40,14 @@ a{color:var(--green)}
 .what .how-l li{position:relative;padding-left:34px;font-size:17.5px}
 .what .how-l li::before{content:'✓';position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;line-height:1}
 .what .why{max-width:760px;margin:26px 0 0;font-size:18px;font-weight:600;color:var(--green-d);background:var(--sage);border-radius:20px;padding:20px 26px}
+.proof .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.proof .pcard{margin:0;background:var(--white);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.proof .pcard img{display:block;width:100%;height:auto}
+.proof .pcard figcaption{padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+.proof .pcard figcaption b{font-family:'Fraunces',Georgia,serif;font-size:19px;color:var(--green-d);font-weight:600}
+.proof .pcard figcaption span{font-size:15.5px;color:var(--muted)}
+.proof .pnote{margin:22px 0 0;font-size:14.5px;color:var(--muted);max-width:760px}
+@media(max-width:700px){.proof .pgrid{grid-template-columns:1fr}}
 @media(max-width:700px){.what .how{padding:24px 20px}.what .how-t{font-size:19px}.what .how-l li{font-size:16.5px}}
 .head{display:flex;flex-direction:column;gap:14px;margin-bottom:46px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 32px;border-radius:999px;background:var(--green);color:#fff;font-weight:700;font-size:17px;text-decoration:none;text-align:center;box-shadow:0 8px 20px rgba(75,115,85,.22)}
@@ -238,11 +246,6 @@ body.en .en-only{display:block}
 <style>html{scroll-behavior:smooth}</style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
-<style>
-.sci{gap:12px}
-.sci .tag{align-self:flex-start;background:var(--green);color:#fff;font-weight:700;font-size:12.5px;letter-spacing:1px;text-transform:uppercase;border-radius:999px;padding:5px 12px}
-.sci .src{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:13px;font-weight:700;color:var(--green-d);line-height:1.4}
-</style>
 </head>
 <body>
 <div>
@@ -267,14 +270,14 @@ body.en .en-only{display:block}
 <div class="hook"><p data-en="Online&lt;br/&gt;guided&lt;br/&gt;psychopedagogical&lt;br/&gt;support">Suporte<br/>Psicopedagógico<br/>On line<br/>Orientado</p></div>
 <div class="eyebrow" data-en="Psychopedagogical mentoring for families">Mentoria psicopedagógica para famílias</div>
 <h1 data-en="Learning can feel lighter with a personalized skill-stimulation plan made for your child." style="margin-top:14px">Aprender pode ser mais leve com um plano de estímulos de habilidades personalizado para o seu filho.</h1>
-<p class="sub" data-en="Every week, your family receives an activity plan designed for your child, prepared and reviewed by a neuropsychopedagogue (a specialist in learning and the brain). You guide it at home, with step-by-step instructions and professional support.">Toda semana, sua família recebe um plano de atividades pensado para a criança, preparado e revisado por uma neuropsicopedagoga. Você conduz em casa, com passo a passo e orientação profissional.</p>
+<p class="sub" data-en="You don't need to figure out on your own what to do at home. Every week, your family receives a plan made for your child, prepared and reviewed by a neuropsychopedagogue who follows along throughout the month.">Você não precisa descobrir sozinha(o) o que fazer em casa. Toda semana, sua família recebe um plano feito para a criança, preparado e revisado por uma neuropsicopedagoga que acompanha tudo ao longo do mês.</p>
 <div class="cta">
 <a class="btn" data-en="Chat now" href="https://wa.me/message/4W5EBGGFLVN3A1">Converse agora</a>
 <a class="btn ghost" data-en="I've decided: create my access" href="https://app.mentoriaaprender.com.br">Já decidi: criar meu acesso</a>
 <a class="lnk" data-en="Learn more" href="#como-funciona">Saiba mais</a>
 </div>
 <p class="micro" data-en="For children and teens from 2 to 14 years old. No lock-in: cancel anytime.">Para crianças e adolescentes de 2 a 14 anos. Sem fidelidade: cancele quando quiser.</p>
-<p class="micro en-only">Note: the Mentoria and its app are currently in Portuguese.</p>
+<p class="micro en-only">Note: the Mentoria and its platform are currently in Portuguese.</p>
 </div>
 <div class="photo">
 <img alt="Michelle Giannotti Baptista, neuropsicopedagoga, trabalhando em seu notebook" class="hp" data-alt-en="Michelle Giannotti Baptista, neuropsychopedagogue, working at her laptop" fetchpriority="high" height="1280" src="michelle-topo.jpg" width="720"/>
@@ -290,6 +293,27 @@ body.en .en-only{display:block}
 <div class="ti" data-en='&lt;span class="ck"&gt;✓&lt;/span&gt;Secure online payment'><span class="ck">✓</span>Pagamento online seguro</div>
 </div>
 </section>
+<!-- PROVAS REAIS -->
+<section class="sec g proof" id="registros">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow" data-en="Real records">Registros reais</div>
+<h2 class="h2" data-en="What families show us from school">O que as famílias nos mostram da escola</h2>
+<p class="lead" data-en="Two school records shared by families, with names and school identification hidden to protect the children.">Dois registros escolares compartilhados por famílias, com nomes e identificação da escola ocultados para proteger as crianças.</p>
+</div>
+<div class="pgrid">
+<figure class="pcard">
+<img alt="Trecho de relatório escolar de fim de ano, com nome do aluno ocultado" height="740" loading="lazy" src="prova-relatorio.jpg" width="792"/>
+<figcaption><b data-en="End-of-year school report">Relatório escolar de fim de ano</b><span data-en="“Gradual and consistent increase in concentration time” and “greater autonomy to organize notebook, planner and daily materials”.">“Aumento gradual e consistente no tempo de concentração” e “maior autonomia para organizar seu caderno, agenda e materiais de uso diário”.</span></figcaption>
+</figure>
+<figure class="pcard">
+<img alt="Medalha Aluno Superação, 4º ano, 2026, com nome do aluno ocultado" height="880" loading="lazy" src="prova-medalha.jpg" width="720"/>
+<figcaption><b data-en="“Overcoming Student” medal">Medalha “Aluno Superação”</b><span data-en="Recognition from the school to a 4th-grade student, in 2026.">Reconhecimento da escola a um aluno do 4º ano, em 2026.</span></figcaption>
+</figure>
+</div>
+<p class="pnote" data-en="Every child has their own pace. These records show real journeys and do not guarantee the same results.">Cada criança tem o seu tempo. Estes registros mostram trajetórias reais e não garantem os mesmos resultados.</p>
+</div>
+</section>
 <!-- O QUE É A MENTORIA -->
 <section class="sec w what" id="o-que-e">
 <div class="wrap">
@@ -301,9 +325,9 @@ body.en .en-only{display:block}
 <div class="how">
 <p class="how-t" data-en="How it works:">Funciona assim:</p>
 <ul class="how-l">
-<li data-en="Every week you receive an activity plan through the app, designed for your child and prepared and reviewed by me, a neuropsychopedagogue.">Toda semana você recebe pelo app um plano de atividades pensado para o seu filho, preparado e revisado por mim, neuropsicopedagoga.</li>
+<li data-en="Every week you receive an activity plan through the platform, designed for your child and prepared and reviewed by me, a neuropsychopedagogue.">Toda semana você recebe pela plataforma um plano de atividades pensado para o seu filho, preparado e revisado por mim, neuropsicopedagoga.</li>
 <li data-en="You do the activities together with your child, a little each day.">Você faz as atividades junto com a criança, um pouco por dia.</li>
-<li data-en="I follow everything through the app and guide you every step of the way.">Eu acompanho tudo pelo app e oriento cada passo.</li>
+<li data-en="I follow everything through the platform and guide you every step of the way.">Eu acompanho tudo pela plataforma e oriento cada passo.</li>
 </ul>
 </div>
 <p class="why" data-en="Family participation is what makes it work: children learn better with someone they trust, and short, frequent practice strengthens learning far more.">A participação da família é o que faz funcionar: a criança aprende melhor com quem ela confia, e a prática curta e frequente fortalece muito mais o aprendizado.</p>
@@ -460,31 +484,13 @@ body.en .en-only{display:block}
 </div>
 </div>
 </section>
-<!-- CIÊNCIA -->
-<section class="sec g" id="ciencia">
-<div class="wrap">
-<div class="head">
-<div class="eyebrow" data-en="What science says">O que a ciência diz</div>
-<h2 class="h2" data-en="Playing together is science">Brincar junto é ciência</h2>
-<p class="lead" data-en="The Mentoria is based on evidence about how parents and children learn and connect.">A Mentoria é baseada em evidências sobre como pais e filhos aprendem e se conectam.</p>
-</div>
-<div class="grid4">
-<div class="card sci"><span class="tag" data-en="Bond">Vínculo</span><h3 data-en="Playing together strengthens the bond">Brincar junto fortalece o vínculo</h3><p data-en="Playing with parents helps children regulate stress and builds safe, loving relationships.">Brincar com os pais ajuda a criança a regular o estresse e constrói relações seguras e afetuosas.</p><span class="src" data-en="American Academy of Pediatrics, 2018">Academia Americana de Pediatria, 2018</span></div>
-<div class="card sci"><span class="tag" data-en="Brain">Cérebro</span><h3 data-en="Back-and-forth exchanges build the brain">Trocas de “ida e volta” constroem o cérebro</h3><p data-en="When an adult responds to what a child does and says, it helps build the architecture of the brain.">Quando o adulto responde ao que a criança faz e diz, ajuda a construir a arquitetura do cérebro.</p><span class="src" data-en="Center on the Developing Child, Harvard University">Center on the Developing Child, Universidade Harvard</span></div>
-<div class="card sci"><span class="tag" data-en="Learning">Aprendizagem</span><h3 data-en="Guided parents, real gains">Pais orientados, ganhos reais</h3><p data-en="When parents are guided to work on specific skills at home, reading gains are substantial.">Quando os pais recebem orientação para trabalhar habilidades específicas em casa, os ganhos na leitura são expressivos.</p><span class="src" data-en="Review of 16 studies with 1,340 families, 2008">Revisão de 16 estudos com 1.340 famílias, 2008</span></div>
-<div class="card sci"><span class="tag" data-en="Format">Formato</span><h3 data-en="A little, often, works better">Pouco e sempre funciona melhor</h3><p data-en="Practicing a little, many times, helps memory more than doing it all at once.">Praticar um pouco, várias vezes, ajuda a memória mais do que fazer tudo de uma vez.</p><span class="src" data-en="Review of 317 experiments, 2006">Revisão de 317 experimentos, 2006</span></div>
-</div>
-<div class="pivot"><p data-en="That is why the Mentoria uses short, playful, guided activities: in family learning, the “how” matters more than the “how much”.">Por isso a Mentoria tem atividades curtas, lúdicas e orientadas: no aprendizado em família, o “como” importa mais do que o “quanto”.</p></div>
-<div class="cta2" style="margin-top:32px"><a class="btn ghost" href="/ciencia.html" data-en="See the research">Ver as pesquisas</a></div>
-</div>
-</section>
 <!-- 8. PREÇO E CONDIÇÕES -->
 <section class="sec" id="valores">
 <div class="wrap">
 <div class="head">
 <div class="eyebrow" data-en="Pricing">Valores</div>
 <h2 class="h2" data-en="A clear price, no lock-in">Um valor claro, sem fidelidade</h2>
-<p class="lead" data-en="Everything your family needs in a single monthly plan.">Tudo o que sua família precisa em um único acompanhamento mensal.</p>
+<p class="lead" data-en="What I do for each family, in a single monthly plan.">O que eu faço por cada família, em um único acompanhamento mensal.</p>
 </div>
 <div class="price">
 <div class="l">
@@ -493,10 +499,11 @@ body.en .en-only{display:block}
 </div>
 <div class="r">
 <ul class="list" style="margin:0">
-<li data-en="Online welcome conversation (optional)">Conversa de acolhimento online (opcional)</li>
+<li data-en="Screening and online welcome conversation (optional), to get to know your child and your routine">Triagem e conversa de acolhimento online (opcional), para conhecer a criança e a rotina</li>
 <li data-en="Weekly plan prepared and reviewed by a neuropsychopedagogue">Plano semanal preparado e revisado por neuropsicopedagoga</li>
 <li data-en="Choice of format: 1, 2 or 4 activities a day">Escolha do formato: 1, 2 ou 4 atividades por dia</li>
 <li data-en="Step-by-step guidance for you to lead at home">Orientação passo a passo para conduzir em casa</li>
+<li data-en="Monthly follow-up, with the plan adjusted to what you tell me">Acompanhamento mensal, com ajuste do plano conforme o que você conta</li>
 <li data-en="Suggestions for games and materials when they make sense">Sugestões de jogos e materiais quando fizerem sentido</li>
 </ul>
 <div class="cta2">
@@ -511,7 +518,7 @@ body.en .en-only{display:block}
 <div data-en="&lt;b&gt;Cancellation&lt;/b&gt;Cancel anytime. Access continues until the end of the period you already paid for."><b>Cancelamento</b>Cancele quando quiser. O acesso continua até o fim do período já pago.</div>
 <div data-en="&lt;b&gt;More than one child&lt;/b&gt;The account is the same, with one subscription per child, at the same monthly price for each."><b>Mais de um filho</b>A conta é a mesma, com uma assinatura para cada filho e o mesmo valor mensal para cada um.</div>
 </div>
-<p class="note en-only" style="margin-top:22px">The Mentoria and its app are currently in Portuguese. Price shown in US dollars (US$).</p>
+<p class="note en-only" style="margin-top:22px">The Mentoria and its platform are currently in Portuguese. Price shown in US dollars (US$).</p>
 <div class="two">
 <div class="panel yes">
 <h3 data-en="What the Mentoria is">O que a Mentoria é</h3>
@@ -563,7 +570,7 @@ body.en .en-only{display:block}
 <div class="wrap">
 <div class="eyebrow" data-en="So, is the answer yes?" style="color:#CFE0CE">Então, a resposta é sim?</div>
 <h2 data-en="Take the first step toward lighter learning">Dê o primeiro passo por um aprender mais leve</h2>
-<p data-en="Start the Mentoria and receive a plan designed for your child, guided by someone who understands learning.">Comece a Mentoria e receba um plano pensado para o seu filho, com orientação de quem entende de aprendizagem.</p>
+<p data-en="You don't need to figure out on your own what to do at home. Start the Mentoria and receive a plan designed for your child, guided by someone who understands learning.">Você não precisa descobrir sozinha(o) o que fazer em casa. Comece a Mentoria e receba um plano pensado para o seu filho, com orientação de quem entende de aprendizagem.</p>
 <div class="cta2">
 <a class="btn light" data-en="Chat now" href="https://wa.me/message/4W5EBGGFLVN3A1">Converse agora</a>
 <a class="btn ghostw" data-en="I've decided: create my access" href="https://app.mentoriaaprender.com.br">Já decidi: criar meu acesso</a>
@@ -583,7 +590,7 @@ body.en .en-only{display:block}
 <a href="mailto:metodoaprenderpsicomi@gmail.com">metodoaprenderpsicomi@gmail.com</a>
 <a href="https://wa.me/message/4W5EBGGFLVN3A1">WhatsApp</a>
 </div>
-<div class="c"><a class="s101" data-en="The science behind the Mentoria" href="/ciencia.html">A ciência por trás da Mentoria</a><a class="s101" data-en="Privacy Policy (in Portuguese)" href="/privacidade.html">Política de Privacidade</a><a class="s101" data-en="Terms of Use (in Portuguese)" href="/termos.html">Termos de Uso</a></div>
+<div class="c"><a class="s101" data-en="Privacy Policy (in Portuguese)" href="/privacidade.html">Política de Privacidade</a><a class="s101" data-en="Terms of Use (in Portuguese)" href="/termos.html">Termos de Uso</a></div>
 </div>
 </footer>
 <div class="sticky">

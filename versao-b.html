@@ -41,6 +41,14 @@ a{color:var(--green)}
 .what .how-l li{position:relative;padding-left:34px;font-size:17.5px}
 .what .how-l li::before{content:'✓';position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;line-height:1}
 .what .why{max-width:760px;margin:26px 0 0;font-size:18px;font-weight:600;color:var(--green-d);background:var(--sage);border-radius:20px;padding:20px 26px}
+.proof .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.proof .pcard{margin:0;background:var(--white);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.proof .pcard img{display:block;width:100%;height:auto}
+.proof .pcard figcaption{padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+.proof .pcard figcaption b{font-family:'Fraunces',Georgia,serif;font-size:19px;color:var(--green-d);font-weight:600}
+.proof .pcard figcaption span{font-size:15.5px;color:var(--muted)}
+.proof .pnote{margin:22px 0 0;font-size:14.5px;color:var(--muted);max-width:760px}
+@media(max-width:700px){.proof .pgrid{grid-template-columns:1fr}}
 @media(max-width:700px){.what .how{padding:24px 20px}.what .how-t{font-size:19px}.what .how-l li{font-size:16.5px}}
 .head{display:flex;flex-direction:column;gap:14px;margin-bottom:46px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 32px;border-radius:999px;background:var(--green);color:#fff;font-weight:700;font-size:17px;text-decoration:none;text-align:center;box-shadow:0 8px 20px rgba(75,115,85,.22)}
@@ -284,6 +292,27 @@ body.en .en-only{display:block}
 <div class="ti" data-en='&lt;span class="ck"&gt;✓&lt;/span&gt;Secure online payment'><span class="ck">✓</span>Pagamento online seguro</div>
 </div>
 </section>
+<!-- PROVAS REAIS -->
+<section class="sec g proof" id="registros">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow" data-en="Real records">Registros reais</div>
+<h2 class="h2" data-en="What families show us from school">O que as famílias nos mostram da escola</h2>
+<p class="lead" data-en="Two school records shared by families, with names and school identification hidden to protect the children.">Dois registros escolares compartilhados por famílias, com nomes e identificação da escola ocultados para proteger as crianças.</p>
+</div>
+<div class="pgrid">
+<figure class="pcard">
+<img alt="Trecho de relatório escolar de fim de ano, com nome do aluno ocultado" height="740" loading="lazy" src="prova-relatorio.jpg" width="792"/>
+<figcaption><b data-en="End-of-year school report">Relatório escolar de fim de ano</b><span data-en="“Gradual and consistent increase in concentration time” and “greater autonomy to organize notebook, planner and daily materials”.">“Aumento gradual e consistente no tempo de concentração” e “maior autonomia para organizar seu caderno, agenda e materiais de uso diário”.</span></figcaption>
+</figure>
+<figure class="pcard">
+<img alt="Medalha Aluno Superação, 4º ano, 2026, com nome do aluno ocultado" height="880" loading="lazy" src="prova-medalha.jpg" width="720"/>
+<figcaption><b data-en="“Overcoming Student” medal">Medalha “Aluno Superação”</b><span data-en="Recognition from the school to a 4th-grade student, in 2026.">Reconhecimento da escola a um aluno do 4º ano, em 2026.</span></figcaption>
+</figure>
+</div>
+<p class="pnote" data-en="Every child has their own pace. These records show real journeys and do not guarantee the same results.">Cada criança tem o seu tempo. Estes registros mostram trajetórias reais e não garantem os mesmos resultados.</p>
+</div>
+</section>
 <!-- O QUE É A MENTORIA -->
 <section class="sec w what" id="o-que-e">
 <div class="wrap">
@@ -460,7 +489,7 @@ body.en .en-only{display:block}
 <div class="head">
 <div class="eyebrow" data-en="Pricing">Valores</div>
 <h2 class="h2" data-en="A clear price, no lock-in">Um valor claro, sem fidelidade</h2>
-<p class="lead" data-en="Everything your family needs in a single monthly plan.">Tudo o que sua família precisa em um único acompanhamento mensal.</p>
+<p class="lead" data-en="What I do for each family, in a single monthly plan.">O que eu faço por cada família, em um único acompanhamento mensal.</p>
 </div>
 <div class="price">
 <div class="l">
@@ -469,10 +498,11 @@ body.en .en-only{display:block}
 </div>
 <div class="r">
 <ul class="list" style="margin:0">
-<li data-en="Online welcome conversation (optional)">Conversa de acolhimento online (opcional)</li>
+<li data-en="Screening and online welcome conversation (optional), to get to know your child and your routine">Triagem e conversa de acolhimento online (opcional), para conhecer a criança e a rotina</li>
 <li data-en="Weekly plan prepared and reviewed by a neuropsychopedagogue">Plano semanal preparado e revisado por neuropsicopedagoga</li>
 <li data-en="Choice of format: 1, 2 or 4 activities a day">Escolha do formato: 1, 2 ou 4 atividades por dia</li>
 <li data-en="Step-by-step guidance for you to lead at home">Orientação passo a passo para conduzir em casa</li>
+<li data-en="Monthly follow-up, with the plan adjusted to what you tell me">Acompanhamento mensal, com ajuste do plano conforme o que você conta</li>
 <li data-en="Suggestions for games and materials when they make sense">Sugestões de jogos e materiais quando fizerem sentido</li>
 </ul>
 <div class="cta2">
@@ -539,7 +569,7 @@ body.en .en-only{display:block}
 <div class="wrap">
 <div class="eyebrow" data-en="So, is the answer yes?" style="color:#CFE0CE">Então, a resposta é sim?</div>
 <h2 data-en="Take the first step toward lighter learning">Dê o primeiro passo por um aprender mais leve</h2>
-<p data-en="Start the Mentoria and receive a plan designed for your child, guided by someone who understands learning.">Comece a Mentoria e receba um plano pensado para o seu filho, com orientação de quem entende de aprendizagem.</p>
+<p data-en="You don't need to figure out on your own what to do at home. Start the Mentoria and receive a plan designed for your child, guided by someone who understands learning.">Você não precisa descobrir sozinha(o) o que fazer em casa. Comece a Mentoria e receba um plano pensado para o seu filho, com orientação de quem entende de aprendizagem.</p>
 <div class="cta2">
 <a class="btn light" data-en="Chat now" href="https://wa.me/message/4W5EBGGFLVN3A1">Converse agora</a>
 <a class="btn ghostw" data-en="I've decided: create my access" href="https://app.mentoriaaprender.com.br">Já decidi: criar meu acesso</a>
